@@ -1,0 +1,18 @@
+{
+    "name": "cabla/slim-api",
+    "autoload": {
+        "psr-4": {
+            "Cabla\\SlimApi\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Krisha Nicole",
+            "email": "krishanicole.comeros@nmsc.edu.ph"
+        }
+    ],
+    "require": {
+        "slim/slim": "^4.15",
+        "slim/psr7": "^1.8"
+    }
+}
